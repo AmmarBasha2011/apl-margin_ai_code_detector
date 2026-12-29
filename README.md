@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة margin_ai_code_detector للغة APL
 
 مكتبة ai_code_detector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ai_code_detector`.
